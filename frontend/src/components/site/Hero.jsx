@@ -56,8 +56,8 @@ export default function Hero() {
                 transition: `font-size 700ms ${EASE}`,
               }}
             >
-              Sweet. Green.<br />
-              <span className="text-[#1E5631]">Naturally nutritious.</span><br />
+              Farm-fresh.<br />
+              <span className="text-[#1E5631]">Clean-label.</span><br />
               Frozen for the world.
             </h1>
 
@@ -70,12 +70,13 @@ export default function Hero() {
                 transition: `max-width 700ms ${EASE}, font-size 700ms ${EASE}, opacity 500ms ease`,
               }}
             >
-              Mr. Frozen sources the best produce direct from farmers and
-              freezes it at its peak &mdash;{" "}
+              Mr. Frozen sources directly from partner farmers and IQF-freezes
+              at peak freshness &mdash;{" "}
               <span className="text-[#0F1A12] font-medium">
                 no added colour, no preservatives, no chemicals
-              </span>. Export-grade green peas, American sweet corn, carrots,
-              cauliflower and our signature protein-rich soya chaap.
+              </span>. Supplying export-grade frozen vegetables, golden potato
+              snacks, and protein-rich soya chaap to buyers across India and
+              global markets.
             </p>
 
             <div
@@ -121,7 +122,7 @@ export default function Hero() {
             >
               <img
                 src={heroImg}
-                alt="Mr. Frozen — peas, sweet corn and soya chaap collage"
+                alt="Mr. Frozen — export-grade frozen vegetables, potato snacks, and soya chaap"
                 className="w-full h-full object-contain"
                 style={{
                   transform: imageActive ? "scale(1.06)" : "scale(1)",
@@ -149,7 +150,7 @@ export default function Hero() {
               >
                 <div>
                   <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-[#E6B325]">Our product family</p>
-                  <p className="mt-1 font-heading text-xl font-semibold leading-tight">Peas · Sweet Corn · Soya Chaap</p>
+                  <p className="mt-1 font-heading text-xl font-semibold leading-tight">IQF Vegetables · Potato Snacks · Soya Chaap</p>
                 </div>
               </div>
             </div>
@@ -162,9 +163,9 @@ export default function Hero() {
                 transition: `opacity 400ms ease, transform 600ms ${EASE}`,
               }}
             >
-              <p className="mf-eyebrow mb-2">Blanch Test · Batch QA</p>
+              <p className="mf-eyebrow mb-2">IQF Precision · Batch QA</p>
               <p className="font-heading text-base text-[#0F1A12] leading-snug">
-                Naturally green. Perfectly boiled. Frozen at peak nutrition.
+                Individually quick-frozen to lock in natural taste, colour, and texture.
               </p>
             </div>
 
@@ -181,13 +182,13 @@ export default function Hero() {
               <span className="mf-eyebrow">Farrukhabad · India → Global</span>
             </div>
             <h1 className="font-heading text-5xl sm:text-6xl font-bold leading-[0.95] tracking-[-0.03em] text-[#0F1A12]">
-              Sweet. Green.<br />
-              <span className="text-[#1E5631]">Naturally nutritious.</span><br />
+              Farm-fresh.<br />
+              <span className="text-[#1E5631]">Clean-label.</span><br />
               Frozen for the world.
             </h1>
             <p className="mt-6 max-w-xl text-base text-[#475E4D] leading-relaxed">
-              Mr. Frozen sources the best produce direct from farmers and freezes it at its peak &mdash;{" "}
-              <span className="text-[#0F1A12] font-medium">no added colour, no preservatives, no chemicals</span>.
+              Mr. Frozen sources directly from partner farmers and IQF-freezes at peak freshness &mdash;{" "}
+              <span className="text-[#0F1A12] font-medium">no added colour, no preservatives, no chemicals</span>. Supplying export-grade frozen vegetables, golden potato snacks, and protein-rich soya chaap to buyers across India and global markets.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <a href="#inquiry" className="inline-flex items-center gap-2 bg-[#1E5631] text-[#FDFDF9] px-6 py-3.5 font-medium text-sm">
