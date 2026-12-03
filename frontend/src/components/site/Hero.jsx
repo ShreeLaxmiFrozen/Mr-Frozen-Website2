@@ -206,7 +206,7 @@ export default function Hero() {
         {/* Trust strip — always visible, doesn't animate */}
         <div className="mt-14 lg:mt-16 grid grid-cols-3 gap-6 max-w-3xl">
           <Stat icon={<Sprout className="w-4 h-4 shrink-0" />} value="1,000+" label="Contract farmers for peak freshness" />
-          <Stat icon={<Globe2 className="w-4 h-4 shrink-0" />} value="Global" label="Registered exporter · Globally active" />
+          <Stat icon={<Globe2 className="w-4 h-4 shrink-0" />} value="Globally Active" label="Registered Exporter" />
           <Stat icon={<ShieldCheck className="w-4 h-4 shrink-0" />} value="ISO · GMP · APEDA" label="Certified facility" />
         </div>
       </div>
