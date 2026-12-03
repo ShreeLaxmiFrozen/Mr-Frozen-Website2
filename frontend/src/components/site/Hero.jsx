@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { ArrowDownRight, Sprout, ShieldCheck, BadgeCheck } from "lucide-react";
 
-const heroImg = "/media/hero-collage.jpg";
+const heroImg = "/media/TopImage.png";
 
 // Grid column ratios for the bidirectional hover effect.
 const RATIOS = {
