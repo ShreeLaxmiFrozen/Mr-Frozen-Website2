@@ -50,47 +50,6 @@ const products = [
   },
 
   {
-    id: "frozen-soya-chaap",
-    name: "Frozen Veg Soya Chaap",
-    tag: "Signature",
-    desc: "Protein-rich, pure soya. No Added Colour. Super-soft, restaurant-grade — perfected over years of recipe refinement.",
-
-    icon: Drumstick,
-
-    img: PACK.chaap,
-    heroImage: PACK.chaap,
-    alt: "Mr. Frozen Frozen Veg Soya Chaap Pack",
-
-    kind: "pack",
-
-    badges: [
-      "No Added Colour",
-      "Protein Rich",
-      "100% Vegetarian",
-    ],
-
-    packs: ["500 g"],
-
-    size: "md",
-
-    seo: {
-      title: "Frozen Veg Soya Chaap | Mr. Frozen | Shree Laxmi Frozen Foods",
-      description:
-        "Premium Frozen Veg Soya Chaap from Shree Laxmi Frozen Foods under the Mr. Frozen brand. Available in retail and bulk packs for distributors, retailers and exporters.",
-      keywords: [
-        "Frozen Veg Soya Chaap",
-        "Soya Chaap",
-        "Frozen Chaap",
-        "Protein Rich Chaap",
-        "Vegetarian Chaap",
-        "Mr. Frozen",
-        "Shree Laxmi Frozen Foods",
-      ],
-      canonical: "https://www.shreelaxmifrozenfoods.com/products/frozen-soya-chaap",
-    },
-  },
-
-  {
     id: "american-sweet-corn",
     name: "American Sweet Corn",
     tag: "Sweet & Juicy",
@@ -132,44 +91,43 @@ const products = [
   },
 
   {
-    id: "cauliflower",
-    name: "Cauliflower",
-    tag: "Snow-White Florets",
-    desc: "Hand-cut, snow-white florets — sized, blanched and quick-frozen at peak. No chemicals, no whitening agents.",
+    id: "frozen-soya-chaap",
+    name: "Frozen Veg Soya Chaap",
+    tag: "Signature",
+    desc: "Protein-rich, pure soya. No Added Colour. Super-soft, restaurant-grade — perfected over years of recipe refinement.",
 
-    icon: Snowflake,
+    icon: Drumstick,
 
-    img: "/media/cauliflower.jpg",
-    heroImage: "/media/cauliflower.jpg",
-    alt: "Premium IQF Frozen Cauliflower by Mr. Frozen",
+    img: PACK.chaap,
+    heroImage: PACK.chaap,
+    alt: "Mr. Frozen Frozen Veg Soya Chaap Pack",
 
-    kind: "image",
+    kind: "pack",
 
     badges: [
-      "A-Grade",
-      "No Chemicals",
+      "No Added Colour",
+      "Protein Rich",
+      "100% Vegetarian",
     ],
 
-    size: "sm",
+    packs: ["500 g"],
+
+    size: "md",
 
     seo: {
-      title: "Frozen Cauliflower | Mr. Frozen | Shree Laxmi Frozen Foods",
-
+      title: "Frozen Veg Soya Chaap | Mr. Frozen | Shree Laxmi Frozen Foods",
       description:
-        "Premium IQF Frozen Cauliflower processed for freshness, natural taste and consistent quality for retail, horeca and export.",
-
+        "Premium Frozen Veg Soya Chaap from Shree Laxmi Frozen Foods under the Mr. Frozen brand. Available in retail and bulk packs for distributors, retailers and exporters.",
       keywords: [
-        "Frozen Cauliflower",
-        "IQF Cauliflower",
-        "Cauliflower Florets",
-        "Frozen Vegetables",
-        "Cauliflower Manufacturer",
+        "Frozen Veg Soya Chaap",
+        "Soya Chaap",
+        "Frozen Chaap",
+        "Protein Rich Chaap",
+        "Vegetarian Chaap",
         "Mr. Frozen",
-        "Shree Laxmi Frozen Foods"
+        "Shree Laxmi Frozen Foods",
       ],
-
-      canonical:
-        "https://www.shreelaxmifrozenfoods.com/products/cauliflower",
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/frozen-soya-chaap",
     },
   },
 
@@ -197,10 +155,8 @@ const products = [
 
     seo: {
       title: "Frozen Carrots | Mr. Frozen | Shree Laxmi Frozen Foods",
-
       description:
         "Premium IQF Frozen Carrots processed for freshness, colour and consistent quality for retail, horeca and export.",
-
       keywords: [
         "Frozen Carrots",
         "IQF Carrots",
@@ -208,11 +164,234 @@ const products = [
         "Diced Carrots",
         "Carrot Manufacturer",
         "Mr. Frozen",
-        "Shree Laxmi Frozen Foods"
+        "Shree Laxmi Frozen Foods",
       ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/carrots",
+    },
+  },
 
-    canonical:
-      "https://www.shreelaxmifrozenfoods.com/products/carrots",
+  {
+    id: "cauliflower",
+    name: "Cauliflower",
+    tag: "Snow-White Florets",
+    desc: "Hand-cut, snow-white florets — sized, blanched and quick-frozen at peak. No chemicals, no whitening agents.",
+
+    icon: Snowflake,
+
+    img: "/media/cauliflower.jpg",
+    heroImage: "/media/cauliflower.jpg",
+    alt: "Premium IQF Frozen Cauliflower by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "A-Grade",
+      "No Chemicals",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen Cauliflower | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium IQF Frozen Cauliflower processed for freshness, natural taste and consistent quality for retail, horeca and export.",
+      keywords: [
+        "Frozen Cauliflower",
+        "IQF Cauliflower",
+        "Cauliflower Florets",
+        "Frozen Vegetables",
+        "Cauliflower Manufacturer",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/cauliflower",
+    },
+  },
+
+  {
+    id: "french-beans",
+    name: "French Beans",
+    tag: "Crisp & Tender",
+    desc: "Young, stringless green beans — trimmed, uniformly cut, blanched and IQF-frozen to lock in natural crunch and colour.",
+
+    icon: Snowflake,
+
+    img: "/media/FrenchBeansD.png",
+    heroImage: "/media/FrenchBeansD.png",
+    alt: "Premium IQF Frozen French Beans by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "A-Grade",
+      "Uniform Cut",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen French Beans | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium IQF Frozen French Beans processed for natural crunch, vibrant colour and consistent quality for retail, horeca and export.",
+      keywords: [
+        "Frozen French Beans",
+        "IQF French Beans",
+        "Frozen Green Beans",
+        "Frozen Vegetables",
+        "French Beans Manufacturer",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/french-beans",
+    },
+  },
+
+  {
+    id: "mix-veg",
+    name: "Mix Veg",
+    tag: "Balanced Blend",
+    desc: "A clean, ready-to-cook IQF medley of farm-fresh vegetables — graded for uniform size, vibrant colour and natural taste.",
+
+    icon: Snowflake,
+
+    img: "/media/MixVegD.JPG",
+    heroImage: "/media/MixVegD.JPG",
+    alt: "Premium IQF Frozen Mix Veg by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "100% Natural",
+      "Ready to Cook",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen Mix Veg | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium IQF Frozen Mixed Vegetables from Shree Laxmi Frozen Foods under the Mr. Frozen brand for retail, horeca and export.",
+      keywords: [
+        "Frozen Mix Veg",
+        "IQF Mixed Vegetables",
+        "Frozen Vegetables",
+        "Mix Veg Manufacturer",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/mix-veg",
+    },
+  },
+
+  {
+    id: "french-fries",
+    name: "French Fries",
+    tag: "Golden & Crispy",
+    desc: "Classic straight-cut fries crafted from high-solid potatoes — crisp golden exterior, fluffy inside, built for consistent frying.",
+
+    icon: Snowflake,
+
+    img: "/media/FrenchFriesD.png",
+    heroImage: "/media/FrenchFriesD.png",
+    alt: "Premium Frozen French Fries by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "Crispy Finish",
+      "HoReCa Grade",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen French Fries | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium Frozen French Fries from Shree Laxmi Frozen Foods under the Mr. Frozen brand. Consistent crispness for retail, horeca and export.",
+      keywords: [
+        "Frozen French Fries",
+        "French Fries",
+        "Potato Fries",
+        "HoReCa French Fries",
+        "Frozen Snacks",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/french-fries",
+    },
+  },
+
+  {
+    id: "potato-wedges",
+    name: "Potato Wedges",
+    tag: "Hearty Cut",
+    desc: "Thick-cut potato wedges with a crisp bite and soft, flavourful centre — quick to cook and ideal for foodservice and retail.",
+
+    icon: Snowflake,
+
+    img: "/media/PotatoWedgesD.png",
+    heroImage: "/media/PotatoWedgesD.png",
+    alt: "Premium Frozen Potato Wedges by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "Thick Cut",
+      "Quick Fry",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen Potato Wedges | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium Frozen Potato Wedges from Shree Laxmi Frozen Foods under the Mr. Frozen brand for retail, horeca and export.",
+      keywords: [
+        "Frozen Potato Wedges",
+        "Potato Wedges",
+        "Frozen Potato Snacks",
+        "HoReCa Potato Wedges",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/potato-wedges",
+    },
+  },
+
+  {
+    id: "hash-browns",
+    name: "Hash Browns",
+    tag: "Crispy & Golden",
+    desc: "Shredded, lightly seasoned potato patties that fry or bake to a crisp, golden-brown finish with consistent shape and portion.",
+
+    icon: Snowflake,
+
+    img: "/media/HashBrownsD.png",
+    heroImage: "/media/HashBrownsD.png",
+    alt: "Premium Frozen Hash Browns by Mr. Frozen",
+
+    kind: "image",
+
+    badges: [
+      "Golden Crisp",
+      "Uniform Portion",
+    ],
+
+    size: "sm",
+
+    seo: {
+      title: "Frozen Hash Browns | Mr. Frozen | Shree Laxmi Frozen Foods",
+      description:
+        "Premium Frozen Hash Browns from Shree Laxmi Frozen Foods under the Mr. Frozen brand for retail, horeca and export.",
+      keywords: [
+        "Frozen Hash Browns",
+        "Hash Browns",
+        "Potato Hash Browns",
+        "Frozen Breakfast Snacks",
+        "Mr. Frozen",
+        "Shree Laxmi Frozen Foods",
+      ],
+      canonical: "https://www.shreelaxmifrozenfoods.com/products/hash-browns",
     },
   },
 ];
