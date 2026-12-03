@@ -11,7 +11,7 @@ const MILESTONES = [
     img: "/media/XPost.png",
     alt: "Union Minister Piyush Goyal post on X announcing 63 MT frozen vegetable export to Qatar",
     link: "https://x.com/PiyushGoyal/status/2125129090487472433",
-    linkLabel: "Check out Piyush GOyal's Tweet",
+    linkLabel: "Check out Piyush Goyal's Tweet",
   },
   {
     id: "apeda-dashboard",
@@ -21,7 +21,7 @@ const MILESTONES = [
     img: "/media/APEDADashboard.png",
     alt: "Official APEDA portal banner featuring the 63 MT frozen vegetable shipment from Farrukhabad to Qatar",
     link: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340721",
-    linkLabel: "Read official PIB(Govt. of India) press release",
+    linkLabel: "Read official PIB (Govt. of India) press release",
   },
   {
     id: "amar-ujala-2025",
@@ -37,12 +37,12 @@ const MILESTONES = [
 
 const PRESS_LINKS = [
   {
-    name: "PIB (Govt. of India)",
-    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2340721",
-  },
-  {
     name: "The Economic Times",
     url: "https://m.economictimes.com/news/new-updates/piyush-goyal-has-good-news-for-ups-food-processing-industry-as-first-63-tonne-shipment-of-frozen-vegetables-from-farrukhabad-is-dispatched-to-qatar/articleshow/136126177.cms",
+  },
+  {
+    name: "The Tribune",
+    url: "https://www.tribuneindia.com/news/business/farrukhabad-ships-first-consignment-of-frozen-vegetables-to-qatar-opening-new-export-opportunities/",
   },
   {
     name: "DD India",
@@ -55,6 +55,10 @@ const PRESS_LINKS = [
   {
     name: "IBTimes India",
     url: "https://www.ibtimes.co.in/india-sends-1st-ever-consignment-frozen-green-peas-mixed-vegetables-qatar-908629",
+  },
+  {
+    name: "Telangana Today",
+    url: "https://telanganatoday.com/india-sends-1st-ever-consignment-of-frozen-green-peas-mixed-vegetables-to-qatar",
   },
 ];
 
