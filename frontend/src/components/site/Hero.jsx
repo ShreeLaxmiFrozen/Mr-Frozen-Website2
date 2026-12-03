@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { ArrowDownRight, Sprout, ShieldCheck, BadgeCheck } from "lucide-react";
+import { ArrowDownRight, Sprout, Globe2, ShieldCheck } from "lucide-react";
 
 const heroImg = "/media/TopImage.png";
 
@@ -205,9 +205,9 @@ export default function Hero() {
 
         {/* Trust strip — always visible, doesn't animate */}
         <div className="mt-14 lg:mt-16 grid grid-cols-3 gap-6 max-w-3xl">
-          <Stat icon={<Sprout className="w-4 h-4" />} value="0" label="Added colour · 0 preservatives" />
-          <Stat icon={<ShieldCheck className="w-4 h-4" />} value="✓" label="Protein-rich soya chaap" />
-          <Stat icon={<BadgeCheck className="w-4 h-4" />} value="A+" label="Farmer-sourced grade" />
+          <Stat icon={<Sprout className="w-4 h-4 shrink-0" />} value="1,000+" label="Contract farmers for peak freshness" />
+          <Stat icon={<Globe2 className="w-4 h-4 shrink-0" />} value="Global" label="Registered exporter · Globally active" />
+          <Stat icon={<ShieldCheck className="w-4 h-4 shrink-0" />} value="ISO · GMP · APEDA" label="Certified facility" />
         </div>
       </div>
     </section>
@@ -216,7 +216,7 @@ export default function Hero() {
 
 const Stat = ({ icon, value, label }) => (
   <div data-testid={`hero-stat-${label.toLowerCase().replace(/\s+/g, '-').replace(/[^a-z0-9-]/g, '')}`} className="border-t border-[#DCE6DF] pt-3">
-    <div className="flex items-center gap-1.5 text-[#1E5631]">{icon}<span className="font-heading text-2xl font-semibold tracking-tight">{value}</span></div>
+    <div className="flex items-center gap-1.5 text-[#1E5631]">{icon}<span className="font-heading text-xl sm:text-2xl font-semibold tracking-tight">{value}</span></div>
     <p className="text-xs uppercase tracking-[0.18em] text-[#475E4D] mt-1">{label}</p>
   </div>
 );
