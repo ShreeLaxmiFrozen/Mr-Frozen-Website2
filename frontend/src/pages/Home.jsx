@@ -9,6 +9,7 @@ import About from "@/components/site/About";
 import Products from "@/components/site/Products";
 import Quality from "@/components/site/Quality";
 import Capabilities from "@/components/site/Capabilities";
+import Certifications from "@/components/site/Certifications";
 import FactoryTour from "@/components/site/FactoryTour";
 import FullTour from "@/components/site/FullTour";
 import Export from "@/components/site/Export";
@@ -37,6 +38,7 @@ export default function Home() {
         <Products />
         <Quality />
         <Capabilities />
+        <Certifications />
         <FactoryTour />
         <Labelling />
         <FullTour />
